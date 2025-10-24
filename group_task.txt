@@ -1,0 +1,11 @@
+                              
+Checked remote connection (git remote -v)         
+Created team_notes.txt with member names and roles(Notepad team_notes.txt)
+Added and committed file                            
+Modified with GitHub usernames and committed         
+Pushed to GitHub                                     
+Pulled updates to sync                               
+Created and switched to feature-update branch      
+Created group_task.txt with commands learned       
+Committed, switched back, and merged                 
+Verified and pushed all commits               
