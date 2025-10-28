@@ -1,0 +1,26 @@
+-------Answer to Q1------
+Stores the entire history of your project
+Keeps configuration data
+Tracks staging area
+Allows Git to revert, compare, or merge versions
+
+------Answer to Q2-------
+git fetch: Downloads new data from the remote without changing your working files.
+git pull:-Does a fetch + merge
+         —it downloads new data and updates your local branch to match the remote.
+
+------Answer to Q3------
+Review changes before committing them.
+
+Selectively choose which changes to include in the next commit.
+
+Organize your work into clear, meaningful commits instead of committing everything at once.
+
+-------Answer to Q4-------
+the  command used to unstages a file without deleting it from your working directory is git reset HEAD <name of the file>
+
+-------Answer to Q5-------
+git revert: Creates a new commit that undoes the changes of a previous commit.
+
+git reset: Moves the branch pointer backward to an earlier commit (can discard commits).
+
